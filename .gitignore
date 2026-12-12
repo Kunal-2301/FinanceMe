@@ -1,0 +1,13 @@
+# Python
+.venv/
+__pycache__/
+.pytest_cache/
+
+# Your private settings (API key) and your personal finance data
+.env
+*.db
+
+# macOS / editors
+.DS_Store
+.vscode/
+.idea/

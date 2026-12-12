@@ -1,0 +1,9 @@
+streamlit               # builds the web app (pages, charts, forms, chat) in pure Python
+altair                  # draws the income vs expenses chart (it comes with Streamlit anyway)
+langchain               # one way of talking to many AIs, so you can switch between them
+langchain-anthropic     # lets LangChain talk to Claude (Anthropic)
+langchain-openai        # lets LangChain talk to GPT (OpenAI)
+langchain-google-genai  # lets LangChain talk to Gemini (Google)
+fastmcp                 # builds the MCP server that lets other AI agents use your transactions
+python-dotenv           # loads settings (like your API keys) from the .env file
+pytest                  # runs the tests in test_app.py
