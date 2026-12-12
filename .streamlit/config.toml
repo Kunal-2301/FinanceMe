@@ -1,4 +1,4 @@
-# Streamlit settings for this app. See https://docs.streamlit.io/develop/api-reference/configuration/config.toml
+# Streamlit settings for this app.
 
 [theme]
 primaryColor = "#0f766e"   # the teal used for buttons and highlights
